@@ -7,19 +7,20 @@ public class Solution {
     public Solution() {}
 
     public String everyOtherChar(String str) {
-        // String fin = "";
-        // int len = str.length();
-        // String check = "";
-        // int i =0;
-        // for (i = len; i>=1; i--){
-        //     if (i % 2 = 0){
-        //         check = str.substring(i-1,i);
-        //         if(check!=" "){
-        //             fin= fin + check;
-        //         }
-        //     }
-        // }
-        return str.length;
+        String fin = "";
+        int len = str.length();
+        String check = "";
+        int in =0;
+        for (i = in; i>=len; i++){
+            if (!(i % 2 == 0)){
+                check = str.substring(i-1,i);
+                if (check != " "){
+                    fin = fin + check; 
+                    
+                }
+            }
+        }
+        return fin;
     }
 
     public int halvingSteps(int num) {
