@@ -8,18 +8,15 @@ public class Solution {
 
     public String everyOtherChar(String str) {
         String fin = "";
-        int len = str.length();
-        String check = "";
-        int in =0;
-        for (i = in; i>=len; i++){
-            if (!(i % 2 == 0)){
-                check = str.substring(i-1,i);
-                if (check != " "){
-                    fin = fin + check; 
-                    
+        int count =0;
+        for (int i = 0; i< str.length(); i++){
+            String check = str.substring(i,i+1);
+            if (!check.equals(" ")){
+                if (count%2==0)
+                    fin+= check;
                 }
-            }
-        }
+            count++;
+            }   
         return fin;
     }
 
@@ -43,10 +40,9 @@ public class Solution {
 
     public String rightTriangle(int rows, String symbol) {
         String tri = "";
-        int i = 0;
         int count = 0;
         int p = 0;
-        for (i = rows; i>=1; i--){
+        for (int i = rows; i>=1; i--){
             count++;
             for (p = 0; p<count; p++){
                 tri = tri+symbol;
